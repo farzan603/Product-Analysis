@@ -1,0 +1,21 @@
+Product_ID,Brand,Laptop_Name,Category,Price,Rating,Reviews,Sales
+1,Dell,Inspiron 15,Business,55000,4.3,1250,850
+2,HP,Pavilion 14,Student,60000,4.4,980,720
+3,Lenovo,IdeaPad Slim 5,Student,58000,4.5,1400,950
+4,Apple,MacBook Air M2,Premium,105000,4.8,2500,1200
+5,ASUS,Vivobook 15,Student,52000,4.2,890,680
+6,Acer,Aspire 7,Gaming,65000,4.3,1100,750
+7,MSI,Katana GF66,Gaming,85000,4.4,720,500
+8,Dell,XPS 13,Premium,115000,4.7,1300,620
+9,HP,Omen 16,Gaming,95000,4.5,980,580
+10,Lenovo,Legion 5,Gaming,105000,4.7,1500,900
+11,Apple,MacBook Pro M3,Premium,165000,4.9,1800,700
+12,ASUS,ROG Strix,Gaming,125000,4.6,1250,650
+13,Acer,Swift Go,Business,72000,4.3,650,420
+14,Dell,Vostro 14,Business,62000,4.1,540,380
+15,HP,EliteBook,Business,85000,4.5,720,510
+16,Lenovo,ThinkPad E14,Business,78000,4.6,890,600
+17,Apple,MacBook Air M1,Premium,85000,4.8,3000,1500
+18,ASUS,ZenBook 14,Premium,95000,4.5,780,450
+19,Acer,Nitro 5,Gaming,78000,4.2,1450,850
+20,MSI,Cyborg 15,Gaming,92000,4.3,680,470
